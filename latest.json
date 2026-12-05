@@ -1,15 +1,15 @@
 {
-  "version": "0.10.1",
+  "version": "0.10.3",
   "notes": "Voir les notes de version",
-  "pub_date": "2026-12-01T16:24:04Z",
+  "pub_date": "2026-12-05T17:13:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2ZYR3h5aGhLOHdaVGM5Z1p6WTAwUGRISWZiUTZlSlo2aDkxOVNyR3ZrWnZ3T2ZjenMwa0ZTcEVvME4rZzBDR3RnVncya0M4NUxVSzF3eEQ4QUVhK0JRRDM3SGcyd3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMzkxCWZpbGU6U2lkZWNvdXJ0LmFwcC50YXIuZ3oKL1E5U0lTTVY2TzNOMzIzcU5GdVVUSlROV0ozQnJSYTlEeS9RWkhpemlrRUhpbzJHUURXUkdERGlsL2F3K2RjQjJUb1BKRHRqQlN5ZXAxbWJwUnNGQ3c9PQo=",
-      "url": "https://github.com/Rokania/sidecourt-releases/releases/download/v0.10.1/Sidecourt.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2ZYR3h5aGhLODBNdjlRNE1Wb20ycHVJRGhWdUo1eVlSZGRuL245dmZ4bnQwc0lJbGVEbCtOMXM0d2cxMys4MTdoRjJzYlpxdkhQcmZqRk5FNHZQeE4rQUdza1lOTHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg5OTY3CWZpbGU6U2lkZWNvdXJ0LmFwcC50YXIuZ3oKL3J5ZzFabXZmRmp6N2c5R2Q2RTZUZXkxdmgzL3NMbHZKRVlCZmE4cUpWbkFTS2ZvWk0rb2o5aHpqMldLVFBWOStPNTdiajVwY1ROUlpYSmpnY2lRQXc9PQo=",
+      "url": "https://github.com/Rokania/sidecourt-releases/releases/download/v0.10.3/Sidecourt.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2ZYR3h5aGhLOC94eE9ReFVsalpoODdXOC9hOThZdVIwTVQ0dVZ2cGZUMGt3VVFzZ3dpdHBoSjlTZDNqVERiRStESVdBa0NFNTdzcHV1RzQ5N1ZCQ09uT0ExTXhCaFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQyMjA2CWZpbGU6U2lkZWNvdXJ0LTAuMTAuMS13aW5kb3dzLXg2NC1zZXR1cC5leGUKMnN1R28wUkhrb2cvSXhEbzhNVUZob2ZqK3B1WURCaUpzVmwvTUo0b3h2TThabTZ3Uk04OFFzbTlzNnAzc0VMOXduZnVGVnhTSTl4Q2FuMUc0K3Y5Q2c9PQo=",
-      "url": "https://github.com/Rokania/sidecourt-releases/releases/download/v0.10.1/Sidecourt-0.10.1-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2ZYR3h5aGhLODJub0wvalY1dnpZdm1rdFdmSVBuWkRhSmRWeTQ0WG9UZENmSzZsMWdsM0ZnbkNvc1dqMHRrYlpOREdXcFQ3L2V5Z1M4QUdkWVNOdGx6WTVGeXdNSmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwNzcxCWZpbGU6U2lkZWNvdXJ0LTAuMTAuMy13aW5kb3dzLXg2NC1zZXR1cC5leGUKM20wSTBIMDNHeCtTN2NXbFdLT1pydmVSUFNpdWdQdWV5UVV4QkQ3Rjl1Z251S2FXbS9IcmpxVWJGR0Y5L0p5M0hJc0tlZXp3Y2xJUnYxbXJtVzE0RFE9PQo=",
+      "url": "https://github.com/Rokania/sidecourt-releases/releases/download/v0.10.3/Sidecourt-0.10.3-windows-x64-setup.exe"
     }
   }
 }
